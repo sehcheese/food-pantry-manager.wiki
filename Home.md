@@ -6,6 +6,7 @@ Welcome to the wiki for the Food Pantry Manager. This wiki documents the technic
 ## Program Architecture
 * [Code Design]()
 * [Database Design]()
+* [Supporting Libraries]()
 
 ## Using the Code
 * [Running and Testing in Eclipse]()
