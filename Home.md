@@ -5,7 +5,7 @@ Welcome to the wiki for the Food Pantry Manager. This wiki documents the technic
 
 ## Program Architecture
 * [Code Design]()
-* [Database Design]()
+* [Database Design](https://github.com/sehcheese/food-pantry-manager/wiki/Database-Design)
 * [Supporting Libraries]()
 
 ## Using the Code
