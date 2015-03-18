@@ -1,5 +1,3 @@
-# Supporting Libraries
-
 ## MySQL Connector
 This project utilizes the official JDBC driver for MySQL, available [here](http://dev.mysql.com/downloads/connector/j/). This facilitates the connection between the front end Java program and the back end MySQL database.
 
