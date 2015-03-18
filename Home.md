@@ -4,9 +4,9 @@
 Welcome to the wiki for the Food Pantry Manager. This wiki documents the technical design of this project. If you're looking for a user guide, look [here]().
 
 ## Program Architecture
-* [Code Design]()
+* [Code Design](https://github.com/sehcheese/food-pantry-manager/wiki/Code-Design)
 * [Database Design](https://github.com/sehcheese/food-pantry-manager/wiki/Database-Design)
-* [Supporting Libraries]()
+* [Supporting Libraries](https://github.com/sehcheese/food-pantry-manager/wiki/Supporting-Libraries)
 
 ## Using the Code
 * [Running and Testing in Eclipse]()
