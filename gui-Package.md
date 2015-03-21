@@ -1,0 +1,8 @@
+## Overview
+Food Pantry Manager uses Java Swing. Classes in the gui package all extend `JFrame`. As such they are each classes for windows. They also contain the logic for operations that take place in those windows (or their components contain that functionality). Of special note are the `LogIn` class and the `FoodPantryManager` class.
+
+## LogIn Class
+`LogIn.java` serves as an entry point to the program. A log in may be attempted upon opening the program (`LogIn` is invoked from `FoodPantryManager`) or a database session timeout (`LogIn` invoked from database operation classes in the database package). A conditional statement near the end of the `attemptLogIn` method handles this. Authentication is handled by the database; the program has no inherent authentication functionality.
+
+## FoodPantryManager Class
+This class is the main window. It has a number of panels that exist as tabs. As the owner of these panels, `FoodPantryManager` provides them with access to each other through methods such as `getAppointmentsPanel`. These are primarily used in updating data in a panel when a new client is selected in the `SearchPanel`. A more proper way to implement this would be for this update to be dispatched from `FoodPantryManager`, but this has not yet been implemented. If you're feeling ambitious, altering this to be handled in the aforementioned way would substantially improve the integrity of the architecture.
