@@ -10,4 +10,4 @@ Welcome to the wiki for the Food Pantry Manager. This wiki documents the technic
 
 ## Using the Code
 * [Running and Testing in Eclipse]()
-* [Submitting Code to this Repository]()
+* [Submitting Code to this Repository](https://github.com/sehcheese/food-pantry-manager/wiki/Submitting-Code-to-this-Repository)
