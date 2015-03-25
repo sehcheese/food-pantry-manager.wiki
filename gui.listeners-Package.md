@@ -1,0 +1,2 @@
+## Overview
+This package has but one class: `entryFieldFocusListener`. This implements the `FocusListener` interface. This listener can be added to `JTextField` elements so that when they receive the focus they highlight all of the text contained therein. This class is located here so that this code is not duplicated across the project. This package is the fitting home for any such generic listener on a GUI element that is likely to be reused.
