@@ -13,6 +13,9 @@ The Food Pantry Manager follows the principles of the [Fork and Pull Request mod
 * Create a pull request from your repository to this repository.
 * Your changes are reviewed and contingently merged into this repository.
 
+## Documentation and Javadoc
+Please document your code well with comments and properly formatted Javadoc. Check out the current published [Javadoc](http://kepler.covenant.edu/~shoelsema/javadoc/). Feel free to help complete and improve this as well!
+
 ## Some Notes about Eclipse Setup
 * The first time you open the Eclipse project, you may not see the projects. To resolve this choose "Import..." from the "File" menu. Under "General", choose "Existing Projects into Workspace". Choose the root directory
 * Make sure the database settings in configuration.cfg are correct. The defaults might not be applicable to your MySQL setup.
